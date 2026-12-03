@@ -1,0 +1,8 @@
+{
+  "CalibrationSeconds": 0.8,
+  "MaxRateDegreesPerSecond": 120.0,
+  "DeadzoneDegreesPerSecond": 1.2,
+  "SmoothingMilliseconds": 2.0,
+  "InvertYaw": false,
+  "InvertPitch": false
+}
